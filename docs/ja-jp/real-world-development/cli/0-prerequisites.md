@@ -1,8 +1,9 @@
 ---
-title: "演習 0: 前提条件"
+title: "レッスン 0 - 前提条件"
+description: "Tailspin Toys の自分用リポジトリを作成し、Copilot CLI ワークショップ用の GitHub Codespace を準備します。"
 authors:
   - geektrainer
-lastUpdated: 2026-06-30
+lastUpdated: 2026-09-18
 ---
 
 Copilot CLI の演習を始める前に、必要な準備を整えます。Tailspin Toys リポジトリの自分用コピーを作成し、[codespace][codespaces] を立ち上げます。次の演習では、その統合ターミナルを使って Copilot CLI をインストールし、実行します。
@@ -38,7 +39,7 @@ Copilot CLI の演習を始める前に、必要な準備を整えます。Tails
 
     ![「Code」ボタンを選択する](../../../_images/ex0-code-button.png)
 
-3. **Codespaces** タブを選択し、**+** ボタンを選択して新しい codespace を作成します。
+3. **Codespaces** タブを選び、**Create codespace on main** を選択します。
 
     ![新しい codespace を作成する](../../../_images/ex0-create-codespace.png)
 
@@ -52,6 +53,20 @@ Codespace の作成には数分かかりますが、すべてのサービスを�
 
 [codespaces]: https://github.com/features/codespaces
 [dev-containers]: https://code.visualstudio.com/docs/devcontainers/containers
+
+## Tailspin Toys を実行する
+
+Codespace のセットアップが完了するまで待ちます。テンプレートがプロジェクトの依存関係、Playwright Chromium、ローカル データベースをインストールします。
+
+1. フォルダー内のファイルを信頼するか確認されたら、**Trust Folder & Continue** を選択します。
+2. リポジトリのルートでターミナルを開き、アプリケーションを起動します。
+
+   ```bash
+   npm run dev
+   ```
+
+3. Codespaces でポート `4321` が利用可能になったら **Open in Browser** を選択し、Tailspin Toys の Web サイトが表示されることを確認します。
+4. ターミナルに戻り、<kbd>Ctrl</kbd>+<kbd>C</kbd> で開発サーバーを停止します。
 ## まとめ
 
 おめでとうございます。ラボ用リポジトリのコピーを作成できました。さらに、Copilot CLI を使い始めるときに使用する codespace の作成も開始しました。
@@ -67,5 +82,6 @@ Copilot CLI をインストールし、GitHub アカウントで認証しまし�
 - [Codespaces クイックスタート][codespaces-quickstart]
 
 [template-repository]: https://docs.github.com/repositories/creating-and-managing-repositories/creating-a-template-repository
+[tailspin-template]: https://github.com/github-samples/tailspin-toys
 [codespaces-quickstart]: https://docs.github.com/codespaces/getting-started/quickstart
 [next-lesson]: ../1-install-copilot-cli/
